@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-remote-defillama",
   "description": "The money held in stablecoins, as DeFiLlama counts it, as a symfony-remote: a figure a day since November 2017, by the currency they are held to",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
